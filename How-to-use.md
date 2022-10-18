@@ -22,3 +22,8 @@ textfCaptcha(".fCaptcha", () => {
 The params for the function textfCaptcha are:
 * **(Required)** A Selector for the HTML element to add the fCaptcha in to.
 * **(Required)** A function that will run when the user confirms that they are not a bot
+* _(Optional can be null)_ A function that will run when the user presses that verify button even if it is incorrect
+* _(Optional can be null)_ A function that will run when the user changes the fCaptcha
+* _(Optional can be null)_ A function that will run when the user gets the verification incorrect
+* _(Optional can not be null)_ caseSensitive: By default it is true when set to false the verification can be lower as long as the input is the same as the verification text
+* _(Optional can be null)_ message: By default the message is `Enter the text you see` but you can change it to any message you want to display
