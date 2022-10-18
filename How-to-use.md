@@ -27,3 +27,4 @@ The params for the function textfCaptcha are:
 * _(Optional can be null)_ A function that will run when the user gets the verification incorrect
 * _(Optional can not be null)_ caseSensitive: By default it is true when set to false the verification can be lower as long as the input is the same as the verification text
 * _(Optional can be null)_ message: By default the message is `Enter the text you see` but you can change it to any message you want to display
+* _(Optional can not be null)_ pos: By default it is `left` you can change it to `left`, `right`, `center` and `justify` it will change the position of the fCaptcha to the input pos
